@@ -11,7 +11,7 @@ function MessageContainer() {
     return () => dispatch(setSelectedUser(null));
   }, [])
 
-   const isOnline = onlineUsers?.includes(selectedUser?._id);
+  const isOnline = onlineUsers?.includes(selectedUser?._id);
   return (
     <>
       {
